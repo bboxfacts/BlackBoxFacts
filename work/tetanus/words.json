@@ -1,0 +1,1636 @@
+{
+ "words": [
+  {
+   "chunk": 0,
+   "i": 0,
+   "text": "Rust",
+   "n": "rust",
+   "s": 0.18,
+   "e": 0.52
+  },
+  {
+   "chunk": 0,
+   "i": 1,
+   "text": "has",
+   "n": "has",
+   "s": 0.52,
+   "e": 0.78
+  },
+  {
+   "chunk": 0,
+   "i": 2,
+   "text": "never",
+   "n": "never",
+   "s": 0.78,
+   "e": 1.24
+  },
+  {
+   "chunk": 0,
+   "i": 3,
+   "text": "given",
+   "n": "given",
+   "s": 1.24,
+   "e": 1.47
+  },
+  {
+   "chunk": 0,
+   "i": 4,
+   "text": "anyone",
+   "n": "anyone",
+   "s": 1.47,
+   "e": 1.81
+  },
+  {
+   "chunk": 0,
+   "i": 5,
+   "text": "tetanus.",
+   "n": "tetanus",
+   "s": 1.81,
+   "e": 2.39
+  },
+  {
+   "chunk": 0,
+   "i": 6,
+   "text": "The",
+   "n": "the",
+   "s": 2.74,
+   "e": 2.84
+  },
+  {
+   "chunk": 0,
+   "i": 7,
+   "text": "dirt",
+   "n": "dirt",
+   "s": 2.84,
+   "e": 3.37
+  },
+  {
+   "chunk": 0,
+   "i": 8,
+   "text": "on",
+   "n": "on",
+   "s": 3.37,
+   "e": 3.55
+  },
+  {
+   "chunk": 0,
+   "i": 9,
+   "text": "the",
+   "n": "the",
+   "s": 3.55,
+   "e": 3.62
+  },
+  {
+   "chunk": 0,
+   "i": 10,
+   "text": "nail",
+   "n": "nail",
+   "s": 3.62,
+   "e": 4.0
+  },
+  {
+   "chunk": 0,
+   "i": 11,
+   "text": "does.",
+   "n": "does",
+   "s": 4.0,
+   "e": 4.45
+  },
+  {
+   "chunk": 1,
+   "i": 0,
+   "text": "Tetanus",
+   "n": "tetanus",
+   "s": 5.05,
+   "e": 5.45
+  },
+  {
+   "chunk": 1,
+   "i": 1,
+   "text": "comes",
+   "n": "comes",
+   "s": 5.45,
+   "e": 5.71
+  },
+  {
+   "chunk": 1,
+   "i": 2,
+   "text": "from",
+   "n": "from",
+   "s": 5.71,
+   "e": 5.85
+  },
+  {
+   "chunk": 1,
+   "i": 3,
+   "text": "a",
+   "n": "a",
+   "s": 5.85,
+   "e": 5.9
+  },
+  {
+   "chunk": 1,
+   "i": 4,
+   "text": "bacterium",
+   "n": "bacterium",
+   "s": 5.9,
+   "e": 6.54
+  },
+  {
+   "chunk": 1,
+   "i": 5,
+   "text": "called",
+   "n": "called",
+   "s": 6.54,
+   "e": 6.87
+  },
+  {
+   "chunk": 1,
+   "i": 6,
+   "text": "Clostridium",
+   "n": "clostridium",
+   "s": 6.87,
+   "e": 7.68
+  },
+  {
+   "chunk": 1,
+   "i": 7,
+   "text": "tetani,",
+   "n": "tetani",
+   "s": 7.68,
+   "e": 8.32
+  },
+  {
+   "chunk": 1,
+   "i": 8,
+   "text": "and",
+   "n": "and",
+   "s": 8.8,
+   "e": 8.89
+  },
+  {
+   "chunk": 1,
+   "i": 9,
+   "text": "it",
+   "n": "it",
+   "s": 8.89,
+   "e": 8.98
+  },
+  {
+   "chunk": 1,
+   "i": 10,
+   "text": "lives",
+   "n": "lives",
+   "s": 8.98,
+   "e": 9.22
+  },
+  {
+   "chunk": 1,
+   "i": 11,
+   "text": "in",
+   "n": "in",
+   "s": 9.22,
+   "e": 9.34
+  },
+  {
+   "chunk": 1,
+   "i": 12,
+   "text": "soil,",
+   "n": "soil",
+   "s": 9.34,
+   "e": 10.02
+  },
+  {
+   "chunk": 1,
+   "i": 13,
+   "text": "dust",
+   "n": "dust",
+   "s": 10.02,
+   "e": 10.51
+  },
+  {
+   "chunk": 1,
+   "i": 14,
+   "text": "and",
+   "n": "and",
+   "s": 10.51,
+   "e": 10.71
+  },
+  {
+   "chunk": 1,
+   "i": 15,
+   "text": "animal",
+   "n": "animal",
+   "s": 10.71,
+   "e": 11.07
+  },
+  {
+   "chunk": 1,
+   "i": 16,
+   "text": "poop.",
+   "n": "poop",
+   "s": 11.07,
+   "e": 11.43
+  },
+  {
+   "chunk": 2,
+   "i": 0,
+   "text": "So",
+   "n": "so",
+   "s": 11.65,
+   "e": 11.8
+  },
+  {
+   "chunk": 2,
+   "i": 1,
+   "text": "basically,",
+   "n": "basically",
+   "s": 11.8,
+   "e": 12.43
+  },
+  {
+   "chunk": 2,
+   "i": 2,
+   "text": "everywhere",
+   "n": "everywhere",
+   "s": 12.43,
+   "e": 12.97
+  },
+  {
+   "chunk": 2,
+   "i": 3,
+   "text": "outside",
+   "n": "outside",
+   "s": 12.97,
+   "e": 13.23
+  },
+  {
+   "chunk": 2,
+   "i": 4,
+   "text": "your",
+   "n": "your",
+   "s": 13.23,
+   "e": 13.32
+  },
+  {
+   "chunk": 2,
+   "i": 5,
+   "text": "front",
+   "n": "front",
+   "s": 13.32,
+   "e": 13.52
+  },
+  {
+   "chunk": 2,
+   "i": 6,
+   "text": "door.",
+   "n": "door",
+   "s": 13.52,
+   "e": 13.79
+  },
+  {
+   "chunk": 3,
+   "i": 0,
+   "text": "Its",
+   "n": "its",
+   "s": 14.37,
+   "e": 14.53
+  },
+  {
+   "chunk": 3,
+   "i": 1,
+   "text": "spores",
+   "n": "spores",
+   "s": 14.53,
+   "e": 15.01
+  },
+  {
+   "chunk": 3,
+   "i": 2,
+   "text": "can",
+   "n": "can",
+   "s": 15.01,
+   "e": 15.14
+  },
+  {
+   "chunk": 3,
+   "i": 3,
+   "text": "survive",
+   "n": "survive",
+   "s": 15.14,
+   "e": 15.58
+  },
+  {
+   "chunk": 3,
+   "i": 4,
+   "text": "out",
+   "n": "out",
+   "s": 15.58,
+   "e": 15.7
+  },
+  {
+   "chunk": 3,
+   "i": 5,
+   "text": "there",
+   "n": "there",
+   "s": 15.7,
+   "e": 15.85
+  },
+  {
+   "chunk": 3,
+   "i": 6,
+   "text": "for",
+   "n": "for",
+   "s": 15.85,
+   "e": 16.13
+  },
+  {
+   "chunk": 3,
+   "i": 7,
+   "text": "years.",
+   "n": "years",
+   "s": 16.13,
+   "e": 16.97
+  },
+  {
+   "chunk": 3,
+   "i": 8,
+   "text": "Just",
+   "n": "just",
+   "s": 17.14,
+   "e": 17.53
+  },
+  {
+   "chunk": 3,
+   "i": 9,
+   "text": "waiting.",
+   "n": "waiting",
+   "s": 17.53,
+   "e": 17.95
+  },
+  {
+   "chunk": 4,
+   "i": 0,
+   "text": "So",
+   "n": "so",
+   "s": 18.59,
+   "e": 18.75
+  },
+  {
+   "chunk": 4,
+   "i": 1,
+   "text": "why",
+   "n": "why",
+   "s": 18.75,
+   "e": 19.19
+  },
+  {
+   "chunk": 4,
+   "i": 2,
+   "text": "blame",
+   "n": "blame",
+   "s": 19.19,
+   "e": 19.53
+  },
+  {
+   "chunk": 4,
+   "i": 3,
+   "text": "rust?",
+   "n": "rust",
+   "s": 19.53,
+   "e": 19.98
+  },
+  {
+   "chunk": 4,
+   "i": 4,
+   "text": "A",
+   "n": "a",
+   "s": 20.47,
+   "e": 20.51
+  },
+  {
+   "chunk": 4,
+   "i": 5,
+   "text": "rusty",
+   "n": "rusty",
+   "s": 20.51,
+   "e": 20.91
+  },
+  {
+   "chunk": 4,
+   "i": 6,
+   "text": "nail",
+   "n": "nail",
+   "s": 20.91,
+   "e": 21.33
+  },
+  {
+   "chunk": 4,
+   "i": 7,
+   "text": "has",
+   "n": "has",
+   "s": 21.33,
+   "e": 21.52
+  },
+  {
+   "chunk": 4,
+   "i": 8,
+   "text": "usually",
+   "n": "usually",
+   "s": 21.52,
+   "e": 22.0
+  },
+  {
+   "chunk": 4,
+   "i": 9,
+   "text": "been",
+   "n": "been",
+   "s": 22.0,
+   "e": 22.13
+  },
+  {
+   "chunk": 4,
+   "i": 10,
+   "text": "sitting",
+   "n": "sitting",
+   "s": 22.13,
+   "e": 22.41
+  },
+  {
+   "chunk": 4,
+   "i": 11,
+   "text": "outside",
+   "n": "outside",
+   "s": 22.41,
+   "e": 22.73
+  },
+  {
+   "chunk": 4,
+   "i": 12,
+   "text": "in",
+   "n": "in",
+   "s": 22.73,
+   "e": 22.81
+  },
+  {
+   "chunk": 4,
+   "i": 13,
+   "text": "the",
+   "n": "the",
+   "s": 22.81,
+   "e": 22.88
+  },
+  {
+   "chunk": 4,
+   "i": 14,
+   "text": "dirt,",
+   "n": "dirt",
+   "s": 22.88,
+   "e": 23.24
+  },
+  {
+   "chunk": 4,
+   "i": 15,
+   "text": "and",
+   "n": "and",
+   "s": 23.52,
+   "e": 23.73
+  },
+  {
+   "chunk": 4,
+   "i": 16,
+   "text": "all",
+   "n": "all",
+   "s": 23.73,
+   "e": 23.99
+  },
+  {
+   "chunk": 4,
+   "i": 17,
+   "text": "that",
+   "n": "that",
+   "s": 23.99,
+   "e": 24.14
+  },
+  {
+   "chunk": 4,
+   "i": 18,
+   "text": "rough",
+   "n": "rough",
+   "s": 24.14,
+   "e": 24.42
+  },
+  {
+   "chunk": 4,
+   "i": 19,
+   "text": "rust",
+   "n": "rust",
+   "s": 24.42,
+   "e": 24.81
+  },
+  {
+   "chunk": 4,
+   "i": 20,
+   "text": "gives",
+   "n": "gives",
+   "s": 24.81,
+   "e": 24.99
+  },
+  {
+   "chunk": 4,
+   "i": 21,
+   "text": "spores",
+   "n": "spores",
+   "s": 24.99,
+   "e": 25.55
+  },
+  {
+   "chunk": 4,
+   "i": 22,
+   "text": "places",
+   "n": "places",
+   "s": 25.55,
+   "e": 25.88
+  },
+  {
+   "chunk": 4,
+   "i": 23,
+   "text": "to",
+   "n": "to",
+   "s": 25.88,
+   "e": 25.95
+  },
+  {
+   "chunk": 4,
+   "i": 24,
+   "text": "hide.",
+   "n": "hide",
+   "s": 25.95,
+   "e": 26.44
+  },
+  {
+   "chunk": 5,
+   "i": 0,
+   "text": "But",
+   "n": "but",
+   "s": 26.92,
+   "e": 27.11
+  },
+  {
+   "chunk": 5,
+   "i": 1,
+   "text": "a",
+   "n": "a",
+   "s": 27.11,
+   "e": 27.16
+  },
+  {
+   "chunk": 5,
+   "i": 2,
+   "text": "shiny",
+   "n": "shiny",
+   "s": 27.16,
+   "e": 27.6
+  },
+  {
+   "chunk": 5,
+   "i": 3,
+   "text": "clean",
+   "n": "clean",
+   "s": 27.6,
+   "e": 27.96
+  },
+  {
+   "chunk": 5,
+   "i": 4,
+   "text": "nail,",
+   "n": "nail",
+   "s": 27.96,
+   "e": 28.38
+  },
+  {
+   "chunk": 5,
+   "i": 5,
+   "text": "a",
+   "n": "a",
+   "s": 28.38,
+   "e": 28.43
+  },
+  {
+   "chunk": 5,
+   "i": 6,
+   "text": "thorn,",
+   "n": "thorn",
+   "s": 28.43,
+   "e": 28.93
+  },
+  {
+   "chunk": 5,
+   "i": 7,
+   "text": "or",
+   "n": "or",
+   "s": 28.93,
+   "e": 29.2
+  },
+  {
+   "chunk": 5,
+   "i": 8,
+   "text": "a",
+   "n": "a",
+   "s": 29.2,
+   "e": 29.25
+  },
+  {
+   "chunk": 5,
+   "i": 9,
+   "text": "garden",
+   "n": "garden",
+   "s": 29.25,
+   "e": 29.65
+  },
+  {
+   "chunk": 5,
+   "i": 10,
+   "text": "scratch",
+   "n": "scratch",
+   "s": 29.65,
+   "e": 30.03
+  },
+  {
+   "chunk": 5,
+   "i": 11,
+   "text": "can",
+   "n": "can",
+   "s": 30.03,
+   "e": 30.19
+  },
+  {
+   "chunk": 5,
+   "i": 12,
+   "text": "carry",
+   "n": "carry",
+   "s": 30.19,
+   "e": 30.44
+  },
+  {
+   "chunk": 5,
+   "i": 13,
+   "text": "it",
+   "n": "it",
+   "s": 30.44,
+   "e": 30.52
+  },
+  {
+   "chunk": 5,
+   "i": 14,
+   "text": "too.",
+   "n": "too",
+   "s": 30.52,
+   "e": 30.83
+  },
+  {
+   "chunk": 6,
+   "i": 0,
+   "text": "Now",
+   "n": "now",
+   "s": 31.3,
+   "e": 31.47
+  },
+  {
+   "chunk": 6,
+   "i": 1,
+   "text": "here's",
+   "n": "here's",
+   "s": 31.47,
+   "e": 31.9
+  },
+  {
+   "chunk": 6,
+   "i": 2,
+   "text": "the",
+   "n": "the",
+   "s": 31.9,
+   "e": 32.08
+  },
+  {
+   "chunk": 6,
+   "i": 3,
+   "text": "insane",
+   "n": "insane",
+   "s": 32.08,
+   "e": 32.63
+  },
+  {
+   "chunk": 6,
+   "i": 4,
+   "text": "part.",
+   "n": "part",
+   "s": 32.63,
+   "e": 32.93
+  },
+  {
+   "chunk": 7,
+   "i": 0,
+   "text": "Push",
+   "n": "push",
+   "s": 33.45,
+   "e": 33.76
+  },
+  {
+   "chunk": 7,
+   "i": 1,
+   "text": "those",
+   "n": "those",
+   "s": 33.76,
+   "e": 33.93
+  },
+  {
+   "chunk": 7,
+   "i": 2,
+   "text": "spores",
+   "n": "spores",
+   "s": 33.93,
+   "e": 34.36
+  },
+  {
+   "chunk": 7,
+   "i": 3,
+   "text": "deep",
+   "n": "deep",
+   "s": 34.36,
+   "e": 34.8
+  },
+  {
+   "chunk": 7,
+   "i": 4,
+   "text": "into",
+   "n": "into",
+   "s": 34.8,
+   "e": 35.05
+  },
+  {
+   "chunk": 7,
+   "i": 5,
+   "text": "a",
+   "n": "a",
+   "s": 35.05,
+   "e": 35.08
+  },
+  {
+   "chunk": 7,
+   "i": 6,
+   "text": "wound,",
+   "n": "wound",
+   "s": 35.08,
+   "e": 35.72
+  },
+  {
+   "chunk": 7,
+   "i": 7,
+   "text": "away",
+   "n": "away",
+   "s": 35.72,
+   "e": 36.01
+  },
+  {
+   "chunk": 7,
+   "i": 8,
+   "text": "from",
+   "n": "from",
+   "s": 36.01,
+   "e": 36.16
+  },
+  {
+   "chunk": 7,
+   "i": 9,
+   "text": "oxygen,",
+   "n": "oxygen",
+   "s": 36.16,
+   "e": 36.71
+  },
+  {
+   "chunk": 7,
+   "i": 10,
+   "text": "and",
+   "n": "and",
+   "s": 37.06,
+   "e": 37.19
+  },
+  {
+   "chunk": 7,
+   "i": 11,
+   "text": "they",
+   "n": "they",
+   "s": 37.19,
+   "e": 37.28
+  },
+  {
+   "chunk": 7,
+   "i": 12,
+   "text": "wake",
+   "n": "wake",
+   "s": 37.28,
+   "e": 37.58
+  },
+  {
+   "chunk": 7,
+   "i": 13,
+   "text": "up",
+   "n": "up",
+   "s": 37.58,
+   "e": 37.76
+  },
+  {
+   "chunk": 7,
+   "i": 14,
+   "text": "and",
+   "n": "and",
+   "s": 37.76,
+   "e": 37.89
+  },
+  {
+   "chunk": 7,
+   "i": 15,
+   "text": "make",
+   "n": "make",
+   "s": 37.89,
+   "e": 38.16
+  },
+  {
+   "chunk": 7,
+   "i": 16,
+   "text": "one",
+   "n": "one",
+   "s": 38.16,
+   "e": 38.28
+  },
+  {
+   "chunk": 7,
+   "i": 17,
+   "text": "of",
+   "n": "of",
+   "s": 38.28,
+   "e": 38.36
+  },
+  {
+   "chunk": 7,
+   "i": 18,
+   "text": "the",
+   "n": "the",
+   "s": 38.36,
+   "e": 38.45
+  },
+  {
+   "chunk": 7,
+   "i": 19,
+   "text": "deadliest",
+   "n": "deadliest",
+   "s": 38.45,
+   "e": 39.17
+  },
+  {
+   "chunk": 7,
+   "i": 20,
+   "text": "toxins",
+   "n": "toxins",
+   "s": 39.17,
+   "e": 39.73
+  },
+  {
+   "chunk": 7,
+   "i": 21,
+   "text": "on",
+   "n": "on",
+   "s": 39.73,
+   "e": 39.96
+  },
+  {
+   "chunk": 7,
+   "i": 22,
+   "text": "Earth.",
+   "n": "earth",
+   "s": 39.96,
+   "e": 40.42
+  },
+  {
+   "chunk": 8,
+   "i": 0,
+   "text": "It",
+   "n": "it",
+   "s": 41.1,
+   "e": 41.22
+  },
+  {
+   "chunk": 8,
+   "i": 1,
+   "text": "crawls",
+   "n": "crawls",
+   "s": 41.22,
+   "e": 41.56
+  },
+  {
+   "chunk": 8,
+   "i": 2,
+   "text": "backwards",
+   "n": "backwards",
+   "s": 41.56,
+   "e": 42.2
+  },
+  {
+   "chunk": 8,
+   "i": 3,
+   "text": "up",
+   "n": "up",
+   "s": 42.2,
+   "e": 42.38
+  },
+  {
+   "chunk": 8,
+   "i": 4,
+   "text": "your",
+   "n": "your",
+   "s": 42.38,
+   "e": 42.54
+  },
+  {
+   "chunk": 8,
+   "i": 5,
+   "text": "nerves,",
+   "n": "nerves",
+   "s": 42.54,
+   "e": 42.97
+  },
+  {
+   "chunk": 8,
+   "i": 6,
+   "text": "all",
+   "n": "all",
+   "s": 42.97,
+   "e": 43.22
+  },
+  {
+   "chunk": 8,
+   "i": 7,
+   "text": "the",
+   "n": "the",
+   "s": 43.22,
+   "e": 43.28
+  },
+  {
+   "chunk": 8,
+   "i": 8,
+   "text": "way",
+   "n": "way",
+   "s": 43.28,
+   "e": 43.43
+  },
+  {
+   "chunk": 8,
+   "i": 9,
+   "text": "into",
+   "n": "into",
+   "s": 43.43,
+   "e": 43.55
+  },
+  {
+   "chunk": 8,
+   "i": 10,
+   "text": "your",
+   "n": "your",
+   "s": 43.55,
+   "e": 43.66
+  },
+  {
+   "chunk": 8,
+   "i": 11,
+   "text": "spinal",
+   "n": "spinal",
+   "s": 43.66,
+   "e": 44.05
+  },
+  {
+   "chunk": 8,
+   "i": 12,
+   "text": "cord.",
+   "n": "cord",
+   "s": 44.05,
+   "e": 44.4
+  },
+  {
+   "chunk": 9,
+   "i": 0,
+   "text": "And",
+   "n": "and",
+   "s": 44.88,
+   "e": 45.0
+  },
+  {
+   "chunk": 9,
+   "i": 1,
+   "text": "there,",
+   "n": "there",
+   "s": 45.0,
+   "e": 45.23
+  },
+  {
+   "chunk": 9,
+   "i": 2,
+   "text": "it",
+   "n": "it",
+   "s": 45.23,
+   "e": 45.4
+  },
+  {
+   "chunk": 9,
+   "i": 3,
+   "text": "cuts",
+   "n": "cuts",
+   "s": 45.4,
+   "e": 45.82
+  },
+  {
+   "chunk": 9,
+   "i": 4,
+   "text": "the",
+   "n": "the",
+   "s": 45.82,
+   "e": 45.9
+  },
+  {
+   "chunk": 9,
+   "i": 5,
+   "text": "brakes.",
+   "n": "brakes",
+   "s": 45.9,
+   "e": 46.36
+  },
+  {
+   "chunk": 9,
+   "i": 6,
+   "text": "The",
+   "n": "the",
+   "s": 46.75,
+   "e": 46.84
+  },
+  {
+   "chunk": 9,
+   "i": 7,
+   "text": "signals",
+   "n": "signals",
+   "s": 46.84,
+   "e": 47.26
+  },
+  {
+   "chunk": 9,
+   "i": 8,
+   "text": "that",
+   "n": "that",
+   "s": 47.26,
+   "e": 47.4
+  },
+  {
+   "chunk": 9,
+   "i": 9,
+   "text": "tell",
+   "n": "tell",
+   "s": 47.4,
+   "e": 47.58
+  },
+  {
+   "chunk": 9,
+   "i": 10,
+   "text": "your",
+   "n": "your",
+   "s": 47.58,
+   "e": 47.68
+  },
+  {
+   "chunk": 9,
+   "i": 11,
+   "text": "muscles",
+   "n": "muscles",
+   "s": 47.68,
+   "e": 47.96
+  },
+  {
+   "chunk": 9,
+   "i": 12,
+   "text": "to",
+   "n": "to",
+   "s": 47.96,
+   "e": 48.09
+  },
+  {
+   "chunk": 9,
+   "i": 13,
+   "text": "relax",
+   "n": "relax",
+   "s": 48.09,
+   "e": 48.65
+  },
+  {
+   "chunk": 9,
+   "i": 14,
+   "text": "stop",
+   "n": "stop",
+   "s": 48.65,
+   "e": 48.97
+  },
+  {
+   "chunk": 9,
+   "i": 15,
+   "text": "getting",
+   "n": "getting",
+   "s": 48.97,
+   "e": 49.19
+  },
+  {
+   "chunk": 9,
+   "i": 16,
+   "text": "through.",
+   "n": "through",
+   "s": 49.19,
+   "e": 49.6
+  },
+  {
+   "chunk": 10,
+   "i": 0,
+   "text": "So",
+   "n": "so",
+   "s": 49.99,
+   "e": 50.1
+  },
+  {
+   "chunk": 10,
+   "i": 1,
+   "text": "your",
+   "n": "your",
+   "s": 50.1,
+   "e": 50.21
+  },
+  {
+   "chunk": 10,
+   "i": 2,
+   "text": "muscles",
+   "n": "muscles",
+   "s": 50.21,
+   "e": 50.48
+  },
+  {
+   "chunk": 10,
+   "i": 3,
+   "text": "clench",
+   "n": "clench",
+   "s": 50.48,
+   "e": 50.97
+  },
+  {
+   "chunk": 10,
+   "i": 4,
+   "text": "and",
+   "n": "and",
+   "s": 50.97,
+   "e": 51.17
+  },
+  {
+   "chunk": 10,
+   "i": 5,
+   "text": "won't",
+   "n": "won't",
+   "s": 51.17,
+   "e": 51.35
+  },
+  {
+   "chunk": 10,
+   "i": 6,
+   "text": "let",
+   "n": "let",
+   "s": 51.35,
+   "e": 51.55
+  },
+  {
+   "chunk": 10,
+   "i": 7,
+   "text": "go.",
+   "n": "go",
+   "s": 51.55,
+   "e": 51.86
+  },
+  {
+   "chunk": 10,
+   "i": 8,
+   "text": "Your",
+   "n": "your",
+   "s": 52.26,
+   "e": 52.39
+  },
+  {
+   "chunk": 10,
+   "i": 9,
+   "text": "jaw",
+   "n": "jaw",
+   "s": 52.39,
+   "e": 52.67
+  },
+  {
+   "chunk": 10,
+   "i": 10,
+   "text": "locks",
+   "n": "locks",
+   "s": 52.67,
+   "e": 53.09
+  },
+  {
+   "chunk": 10,
+   "i": 11,
+   "text": "shut.",
+   "n": "shut",
+   "s": 53.09,
+   "e": 53.57
+  },
+  {
+   "chunk": 10,
+   "i": 12,
+   "text": "That's",
+   "n": "that's",
+   "s": 53.99,
+   "e": 54.21
+  },
+  {
+   "chunk": 10,
+   "i": 13,
+   "text": "why",
+   "n": "why",
+   "s": 54.21,
+   "e": 54.39
+  },
+  {
+   "chunk": 10,
+   "i": 14,
+   "text": "it's",
+   "n": "it's",
+   "s": 54.39,
+   "e": 54.49
+  },
+  {
+   "chunk": 10,
+   "i": 15,
+   "text": "called",
+   "n": "called",
+   "s": 54.49,
+   "e": 54.69
+  },
+  {
+   "chunk": 10,
+   "i": 16,
+   "text": "lockjaw.",
+   "n": "lockjaw",
+   "s": 54.69,
+   "e": 55.18
+  },
+  {
+   "chunk": 11,
+   "i": 0,
+   "text": "And",
+   "n": "and",
+   "s": 55.6,
+   "e": 55.72
+  },
+  {
+   "chunk": 11,
+   "i": 1,
+   "text": "it",
+   "n": "it",
+   "s": 55.72,
+   "e": 55.78
+  },
+  {
+   "chunk": 11,
+   "i": 2,
+   "text": "gets",
+   "n": "gets",
+   "s": 55.78,
+   "e": 55.98
+  },
+  {
+   "chunk": 11,
+   "i": 3,
+   "text": "weirder.",
+   "n": "weirder",
+   "s": 55.98,
+   "e": 56.46
+  },
+  {
+   "chunk": 11,
+   "i": 4,
+   "text": "Its",
+   "n": "its",
+   "s": 56.95,
+   "e": 57.07
+  },
+  {
+   "chunk": 11,
+   "i": 5,
+   "text": "closest",
+   "n": "closest",
+   "s": 57.07,
+   "e": 57.53
+  },
+  {
+   "chunk": 11,
+   "i": 6,
+   "text": "cousin",
+   "n": "cousin",
+   "s": 57.53,
+   "e": 57.98
+  },
+  {
+   "chunk": 11,
+   "i": 7,
+   "text": "is",
+   "n": "is",
+   "s": 57.98,
+   "e": 58.17
+  },
+  {
+   "chunk": 11,
+   "i": 8,
+   "text": "botulinum",
+   "n": "botulinum",
+   "s": 58.17,
+   "e": 58.78
+  },
+  {
+   "chunk": 11,
+   "i": 9,
+   "text": "toxin,",
+   "n": "toxin",
+   "s": 58.78,
+   "e": 59.27
+  },
+  {
+   "chunk": 11,
+   "i": 10,
+   "text": "the",
+   "n": "the",
+   "s": 59.27,
+   "e": 59.46
+  },
+  {
+   "chunk": 11,
+   "i": 11,
+   "text": "stuff",
+   "n": "stuff",
+   "s": 59.46,
+   "e": 59.84
+  },
+  {
+   "chunk": 11,
+   "i": 12,
+   "text": "in",
+   "n": "in",
+   "s": 59.84,
+   "e": 59.99
+  },
+  {
+   "chunk": 11,
+   "i": 13,
+   "text": "Botox,",
+   "n": "botox",
+   "s": 59.99,
+   "e": 60.57
+  },
+  {
+   "chunk": 11,
+   "i": 14,
+   "text": "which",
+   "n": "which",
+   "s": 60.85,
+   "e": 61.08
+  },
+  {
+   "chunk": 11,
+   "i": 15,
+   "text": "does",
+   "n": "does",
+   "s": 61.08,
+   "e": 61.27
+  },
+  {
+   "chunk": 11,
+   "i": 16,
+   "text": "the",
+   "n": "the",
+   "s": 61.27,
+   "e": 61.42
+  },
+  {
+   "chunk": 11,
+   "i": 17,
+   "text": "exact",
+   "n": "exact",
+   "s": 61.42,
+   "e": 62.0
+  },
+  {
+   "chunk": 11,
+   "i": 18,
+   "text": "opposite",
+   "n": "opposite",
+   "s": 62.0,
+   "e": 62.56
+  },
+  {
+   "chunk": 11,
+   "i": 19,
+   "text": "and",
+   "n": "and",
+   "s": 62.56,
+   "e": 62.66
+  },
+  {
+   "chunk": 11,
+   "i": 20,
+   "text": "makes",
+   "n": "makes",
+   "s": 62.66,
+   "e": 62.86
+  },
+  {
+   "chunk": 11,
+   "i": 21,
+   "text": "muscles",
+   "n": "muscles",
+   "s": 62.86,
+   "e": 63.21
+  },
+  {
+   "chunk": 11,
+   "i": 22,
+   "text": "go",
+   "n": "go",
+   "s": 63.21,
+   "e": 63.33
+  },
+  {
+   "chunk": 11,
+   "i": 23,
+   "text": "limp.",
+   "n": "limp",
+   "s": 63.33,
+   "e": 63.87
+  },
+  {
+   "chunk": 12,
+   "i": 0,
+   "text": "That's",
+   "n": "that's",
+   "s": 64.45,
+   "e": 64.65
+  },
+  {
+   "chunk": 12,
+   "i": 1,
+   "text": "what",
+   "n": "what",
+   "s": 64.65,
+   "e": 64.76
+  },
+  {
+   "chunk": 12,
+   "i": 2,
+   "text": "your",
+   "n": "your",
+   "s": 64.76,
+   "e": 64.87
+  },
+  {
+   "chunk": 12,
+   "i": 3,
+   "text": "tetanus",
+   "n": "tetanus",
+   "s": 64.87,
+   "e": 65.23
+  },
+  {
+   "chunk": 12,
+   "i": 4,
+   "text": "shot",
+   "n": "shot",
+   "s": 65.23,
+   "e": 65.42
+  },
+  {
+   "chunk": 12,
+   "i": 5,
+   "text": "is",
+   "n": "is",
+   "s": 65.42,
+   "e": 65.55
+  },
+  {
+   "chunk": 12,
+   "i": 6,
+   "text": "for.",
+   "n": "for",
+   "s": 65.55,
+   "e": 65.83
+  },
+  {
+   "chunk": 12,
+   "i": 7,
+   "text": "Because",
+   "n": "because",
+   "s": 66.2,
+   "e": 66.53
+  },
+  {
+   "chunk": 12,
+   "i": 8,
+   "text": "remember:",
+   "n": "remember",
+   "s": 66.53,
+   "e": 66.96
+  },
+  {
+   "chunk": 13,
+   "i": 0,
+   "text": "Follow",
+   "n": "follow",
+   "s": 67.29,
+   "e": 67.61
+  },
+  {
+   "chunk": 13,
+   "i": 1,
+   "text": "for",
+   "n": "for",
+   "s": 67.61,
+   "e": 67.77
+  },
+  {
+   "chunk": 13,
+   "i": 2,
+   "text": "a",
+   "n": "a",
+   "s": 67.77,
+   "e": 67.81
+  },
+  {
+   "chunk": 13,
+   "i": 3,
+   "text": "daily",
+   "n": "daily",
+   "s": 67.81,
+   "e": 68.14
+  },
+  {
+   "chunk": 13,
+   "i": 4,
+   "text": "fact",
+   "n": "fact",
+   "s": 68.14,
+   "e": 68.49
+  },
+  {
+   "chunk": 13,
+   "i": 5,
+   "text": "you'll",
+   "n": "you'll",
+   "s": 68.49,
+   "e": 68.77
+  },
+  {
+   "chunk": 13,
+   "i": 6,
+   "text": "never",
+   "n": "never",
+   "s": 68.77,
+   "e": 69.2
+  },
+  {
+   "chunk": 13,
+   "i": 7,
+   "text": "unlearn.",
+   "n": "unlearn",
+   "s": 69.2,
+   "e": 69.59
+  }
+ ],
+ "lines": [
+  "Rust has never given anyone tetanus. The dirt on the nail does.",
+  "Tetanus comes from a bacterium called Clostridium tetani, and it lives in soil, dust and animal poop.",
+  "So basically, everywhere outside your front door.",
+  "Its spores can survive out there for years. Just waiting.",
+  "So why blame rust? A rusty nail has usually been sitting outside in the dirt, and all that rough rust gives spores places to hide.",
+  "But a shiny clean nail, a thorn, or a garden scratch can carry it too.",
+  "Now here's the insane part.",
+  "Push those spores deep into a wound, away from oxygen, and they wake up and make one of the deadliest toxins on Earth.",
+  "It crawls backwards up your nerves, all the way into your spinal cord.",
+  "And there, it cuts the brakes. The signals that tell your muscles to relax stop getting through.",
+  "So your muscles clench and won't let go. Your jaw locks shut. That's why it's called lockjaw.",
+  "And it gets weirder. Its closest cousin is botulinum toxin, the stuff in Botox, which does the exact opposite and makes muscles go limp.",
+  "That's what your tetanus shot is for. Because remember:",
+  "Follow for a daily fact you'll never unlearn."
+ ]
+}
