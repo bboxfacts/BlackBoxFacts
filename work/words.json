@@ -1,0 +1,1717 @@
+{
+ "words": [
+  {
+   "chunk": 0,
+   "i": 0,
+   "text": "America",
+   "n": "america",
+   "s": 0.11,
+   "e": 0.68
+  },
+  {
+   "chunk": 0,
+   "i": 1,
+   "text": "once",
+   "n": "once",
+   "s": 0.68,
+   "e": 1.09
+  },
+  {
+   "chunk": 0,
+   "i": 2,
+   "text": "forced",
+   "n": "forced",
+   "s": 1.09,
+   "e": 1.47
+  },
+  {
+   "chunk": 0,
+   "i": 3,
+   "text": "margarine",
+   "n": "margarine",
+   "s": 1.47,
+   "e": 2.06
+  },
+  {
+   "chunk": 0,
+   "i": 4,
+   "text": "to",
+   "n": "to",
+   "s": 2.06,
+   "e": 2.18
+  },
+  {
+   "chunk": 0,
+   "i": 5,
+   "text": "be",
+   "n": "be",
+   "s": 2.18,
+   "e": 2.35
+  },
+  {
+   "chunk": 0,
+   "i": 6,
+   "text": "dyed",
+   "n": "dyed",
+   "s": 2.35,
+   "e": 2.9
+  },
+  {
+   "chunk": 0,
+   "i": 7,
+   "text": "pink.",
+   "n": "pink",
+   "s": 3.25,
+   "e": 3.89
+  },
+  {
+   "chunk": 1,
+   "i": 0,
+   "text": "Not",
+   "n": "not",
+   "s": 3.89,
+   "e": 4.22
+  },
+  {
+   "chunk": 1,
+   "i": 1,
+   "text": "a",
+   "n": "a",
+   "s": 4.22,
+   "e": 4.27
+  },
+  {
+   "chunk": 1,
+   "i": 2,
+   "text": "joke.",
+   "n": "joke",
+   "s": 4.27,
+   "e": 4.72
+  },
+  {
+   "chunk": 1,
+   "i": 3,
+   "text": "In",
+   "n": "in",
+   "s": 4.72,
+   "e": 4.87
+  },
+  {
+   "chunk": 1,
+   "i": 4,
+   "text": "the",
+   "n": "the",
+   "s": 4.87,
+   "e": 4.94
+  },
+  {
+   "chunk": 1,
+   "i": 5,
+   "text": "late",
+   "n": "late",
+   "s": 4.94,
+   "e": 5.23
+  },
+  {
+   "chunk": 1,
+   "i": 6,
+   "text": "eighteen",
+   "n": "eighteen",
+   "s": 5.23,
+   "e": 5.5
+  },
+  {
+   "chunk": 1,
+   "i": 7,
+   "text": "hundreds,",
+   "n": "hundreds",
+   "s": 5.5,
+   "e": 5.87
+  },
+  {
+   "chunk": 1,
+   "i": 8,
+   "text": "New",
+   "n": "new",
+   "s": 5.87,
+   "e": 6.08
+  },
+  {
+   "chunk": 1,
+   "i": 9,
+   "text": "Hampshire,",
+   "n": "hampshire",
+   "s": 6.08,
+   "e": 6.54
+  },
+  {
+   "chunk": 1,
+   "i": 10,
+   "text": "Vermont",
+   "n": "vermont",
+   "s": 6.54,
+   "e": 7.05
+  },
+  {
+   "chunk": 1,
+   "i": 11,
+   "text": "and",
+   "n": "and",
+   "s": 7.05,
+   "e": 7.32
+  },
+  {
+   "chunk": 1,
+   "i": 12,
+   "text": "South",
+   "n": "south",
+   "s": 7.32,
+   "e": 7.57
+  },
+  {
+   "chunk": 1,
+   "i": 13,
+   "text": "Dakota",
+   "n": "dakota",
+   "s": 7.57,
+   "e": 8.14
+  },
+  {
+   "chunk": 1,
+   "i": 14,
+   "text": "passed",
+   "n": "passed",
+   "s": 8.14,
+   "e": 8.49
+  },
+  {
+   "chunk": 1,
+   "i": 15,
+   "text": "pink",
+   "n": "pink",
+   "s": 8.49,
+   "e": 8.88
+  },
+  {
+   "chunk": 1,
+   "i": 16,
+   "text": "margarine",
+   "n": "margarine",
+   "s": 8.88,
+   "e": 9.4
+  },
+  {
+   "chunk": 1,
+   "i": 17,
+   "text": "laws.",
+   "n": "laws",
+   "s": 9.4,
+   "e": 9.78
+  },
+  {
+   "chunk": 2,
+   "i": 0,
+   "text": "Why?",
+   "n": "why",
+   "s": 10.17,
+   "e": 10.55
+  },
+  {
+   "chunk": 2,
+   "i": 1,
+   "text": "Because",
+   "n": "because",
+   "s": 10.85,
+   "e": 11.14
+  },
+  {
+   "chunk": 2,
+   "i": 2,
+   "text": "margarine",
+   "n": "margarine",
+   "s": 11.14,
+   "e": 11.59
+  },
+  {
+   "chunk": 2,
+   "i": 3,
+   "text": "is",
+   "n": "is",
+   "s": 11.59,
+   "e": 11.82
+  },
+  {
+   "chunk": 2,
+   "i": 4,
+   "text": "naturally",
+   "n": "naturally",
+   "s": 11.82,
+   "e": 12.25
+  },
+  {
+   "chunk": 2,
+   "i": 5,
+   "text": "white.",
+   "n": "white",
+   "s": 12.25,
+   "e": 12.68
+  },
+  {
+   "chunk": 2,
+   "i": 6,
+   "text": "It",
+   "n": "it",
+   "s": 12.94,
+   "e": 13.12
+  },
+  {
+   "chunk": 2,
+   "i": 7,
+   "text": "started",
+   "n": "started",
+   "s": 13.12,
+   "e": 13.45
+  },
+  {
+   "chunk": 2,
+   "i": 8,
+   "text": "as",
+   "n": "as",
+   "s": 13.45,
+   "e": 13.63
+  },
+  {
+   "chunk": 2,
+   "i": 9,
+   "text": "beef",
+   "n": "beef",
+   "s": 13.63,
+   "e": 13.88
+  },
+  {
+   "chunk": 2,
+   "i": 10,
+   "text": "fat,",
+   "n": "fat",
+   "s": 13.88,
+   "e": 14.2
+  },
+  {
+   "chunk": 2,
+   "i": 11,
+   "text": "invented",
+   "n": "invented",
+   "s": 14.2,
+   "e": 14.71
+  },
+  {
+   "chunk": 2,
+   "i": 12,
+   "text": "to",
+   "n": "to",
+   "s": 14.71,
+   "e": 14.8
+  },
+  {
+   "chunk": 2,
+   "i": 13,
+   "text": "win",
+   "n": "win",
+   "s": 14.8,
+   "e": 14.95
+  },
+  {
+   "chunk": 2,
+   "i": 14,
+   "text": "a",
+   "n": "a",
+   "s": 14.95,
+   "e": 14.99
+  },
+  {
+   "chunk": 2,
+   "i": 15,
+   "text": "prize",
+   "n": "prize",
+   "s": 14.99,
+   "e": 15.32
+  },
+  {
+   "chunk": 2,
+   "i": 16,
+   "text": "from",
+   "n": "from",
+   "s": 15.32,
+   "e": 15.45
+  },
+  {
+   "chunk": 2,
+   "i": 17,
+   "text": "Napoleon",
+   "n": "napoleon",
+   "s": 15.45,
+   "e": 15.89
+  },
+  {
+   "chunk": 2,
+   "i": 18,
+   "text": "the",
+   "n": "the",
+   "s": 15.89,
+   "e": 15.95
+  },
+  {
+   "chunk": 2,
+   "i": 19,
+   "text": "Third.",
+   "n": "third",
+   "s": 15.95,
+   "e": 16.25
+  },
+  {
+   "chunk": 3,
+   "i": 0,
+   "text": "And",
+   "n": "and",
+   "s": 16.52,
+   "e": 16.8
+  },
+  {
+   "chunk": 3,
+   "i": 1,
+   "text": "dairy",
+   "n": "dairy",
+   "s": 16.8,
+   "e": 17.03
+  },
+  {
+   "chunk": 3,
+   "i": 2,
+   "text": "farmers",
+   "n": "farmers",
+   "s": 17.03,
+   "e": 17.39
+  },
+  {
+   "chunk": 3,
+   "i": 3,
+   "text": "were",
+   "n": "were",
+   "s": 17.39,
+   "e": 17.5
+  },
+  {
+   "chunk": 3,
+   "i": 4,
+   "text": "terrified",
+   "n": "terrified",
+   "s": 17.5,
+   "e": 18.4
+  },
+  {
+   "chunk": 3,
+   "i": 5,
+   "text": "people",
+   "n": "people",
+   "s": 18.4,
+   "e": 18.63
+  },
+  {
+   "chunk": 3,
+   "i": 6,
+   "text": "would",
+   "n": "would",
+   "s": 18.63,
+   "e": 18.77
+  },
+  {
+   "chunk": 3,
+   "i": 7,
+   "text": "mistake",
+   "n": "mistake",
+   "s": 18.77,
+   "e": 19.07
+  },
+  {
+   "chunk": 3,
+   "i": 8,
+   "text": "it",
+   "n": "it",
+   "s": 19.07,
+   "e": 19.14
+  },
+  {
+   "chunk": 3,
+   "i": 9,
+   "text": "for",
+   "n": "for",
+   "s": 19.14,
+   "e": 19.23
+  },
+  {
+   "chunk": 3,
+   "i": 10,
+   "text": "butter.",
+   "n": "butter",
+   "s": 19.23,
+   "e": 19.53
+  },
+  {
+   "chunk": 4,
+   "i": 0,
+   "text": "But",
+   "n": "but",
+   "s": 19.97,
+   "e": 20.39
+  },
+  {
+   "chunk": 4,
+   "i": 1,
+   "text": "here's",
+   "n": "here's",
+   "s": 20.39,
+   "e": 20.63
+  },
+  {
+   "chunk": 4,
+   "i": 2,
+   "text": "the",
+   "n": "the",
+   "s": 20.63,
+   "e": 20.72
+  },
+  {
+   "chunk": 4,
+   "i": 3,
+   "text": "insane",
+   "n": "insane",
+   "s": 20.72,
+   "e": 21.01
+  },
+  {
+   "chunk": 4,
+   "i": 4,
+   "text": "part.",
+   "n": "part",
+   "s": 21.01,
+   "e": 21.27
+  },
+  {
+   "chunk": 4,
+   "i": 5,
+   "text": "Butter's",
+   "n": "butter's",
+   "s": 21.48,
+   "e": 21.84
+  },
+  {
+   "chunk": 4,
+   "i": 6,
+   "text": "yellow",
+   "n": "yellow",
+   "s": 21.84,
+   "e": 22.2
+  },
+  {
+   "chunk": 4,
+   "i": 7,
+   "text": "isn't",
+   "n": "isn't",
+   "s": 22.3,
+   "e": 22.66
+  },
+  {
+   "chunk": 4,
+   "i": 8,
+   "text": "really",
+   "n": "really",
+   "s": 22.66,
+   "e": 22.91
+  },
+  {
+   "chunk": 4,
+   "i": 9,
+   "text": "butter",
+   "n": "butter",
+   "s": 22.91,
+   "e": 23.46
+  },
+  {
+   "chunk": 4,
+   "i": 10,
+   "text": "either.",
+   "n": "either",
+   "s": 23.46,
+   "e": 23.85
+  },
+  {
+   "chunk": 5,
+   "i": 0,
+   "text": "It's",
+   "n": "it's",
+   "s": 24.18,
+   "e": 24.38
+  },
+  {
+   "chunk": 5,
+   "i": 1,
+   "text": "beta",
+   "n": "beta",
+   "s": 24.38,
+   "e": 24.68
+  },
+  {
+   "chunk": 5,
+   "i": 2,
+   "text": "carotene,",
+   "n": "carotene",
+   "s": 24.68,
+   "e": 25.21
+  },
+  {
+   "chunk": 5,
+   "i": 3,
+   "text": "the",
+   "n": "the",
+   "s": 25.21,
+   "e": 25.42
+  },
+  {
+   "chunk": 5,
+   "i": 4,
+   "text": "orange",
+   "n": "orange",
+   "s": 25.42,
+   "e": 25.7
+  },
+  {
+   "chunk": 5,
+   "i": 5,
+   "text": "pigment",
+   "n": "pigment",
+   "s": 25.7,
+   "e": 26.02
+  },
+  {
+   "chunk": 5,
+   "i": 6,
+   "text": "in",
+   "n": "in",
+   "s": 26.02,
+   "e": 26.16
+  },
+  {
+   "chunk": 5,
+   "i": 7,
+   "text": "fresh",
+   "n": "fresh",
+   "s": 26.16,
+   "e": 26.4
+  },
+  {
+   "chunk": 5,
+   "i": 8,
+   "text": "grass.",
+   "n": "grass",
+   "s": 26.4,
+   "e": 26.82
+  },
+  {
+   "chunk": 5,
+   "i": 9,
+   "text": "Cows",
+   "n": "cows",
+   "s": 27.13,
+   "e": 27.47
+  },
+  {
+   "chunk": 5,
+   "i": 10,
+   "text": "store",
+   "n": "store",
+   "s": 27.47,
+   "e": 27.79
+  },
+  {
+   "chunk": 5,
+   "i": 11,
+   "text": "a",
+   "n": "a",
+   "s": 27.79,
+   "e": 27.82
+  },
+  {
+   "chunk": 5,
+   "i": 12,
+   "text": "lot",
+   "n": "lot",
+   "s": 27.82,
+   "e": 28.12
+  },
+  {
+   "chunk": 5,
+   "i": 13,
+   "text": "of",
+   "n": "of",
+   "s": 28.12,
+   "e": 28.2
+  },
+  {
+   "chunk": 5,
+   "i": 14,
+   "text": "it",
+   "n": "it",
+   "s": 28.2,
+   "e": 28.31
+  },
+  {
+   "chunk": 5,
+   "i": 15,
+   "text": "in",
+   "n": "in",
+   "s": 28.31,
+   "e": 28.42
+  },
+  {
+   "chunk": 5,
+   "i": 16,
+   "text": "their",
+   "n": "their",
+   "s": 28.42,
+   "e": 28.53
+  },
+  {
+   "chunk": 5,
+   "i": 17,
+   "text": "fat,",
+   "n": "fat",
+   "s": 28.53,
+   "e": 28.88
+  },
+  {
+   "chunk": 5,
+   "i": 18,
+   "text": "and",
+   "n": "and",
+   "s": 28.88,
+   "e": 29.12
+  },
+  {
+   "chunk": 5,
+   "i": 19,
+   "text": "it",
+   "n": "it",
+   "s": 29.12,
+   "e": 29.26
+  },
+  {
+   "chunk": 5,
+   "i": 20,
+   "text": "ends",
+   "n": "ends",
+   "s": 29.26,
+   "e": 29.47
+  },
+  {
+   "chunk": 5,
+   "i": 21,
+   "text": "up",
+   "n": "up",
+   "s": 29.47,
+   "e": 29.58
+  },
+  {
+   "chunk": 5,
+   "i": 22,
+   "text": "in",
+   "n": "in",
+   "s": 29.58,
+   "e": 29.64
+  },
+  {
+   "chunk": 5,
+   "i": 23,
+   "text": "the",
+   "n": "the",
+   "s": 29.64,
+   "e": 29.7
+  },
+  {
+   "chunk": 5,
+   "i": 24,
+   "text": "cream.",
+   "n": "cream",
+   "s": 29.7,
+   "e": 30.05
+  },
+  {
+   "chunk": 6,
+   "i": 0,
+   "text": "Goats",
+   "n": "goats",
+   "s": 30.45,
+   "e": 30.77
+  },
+  {
+   "chunk": 6,
+   "i": 1,
+   "text": "turn",
+   "n": "turn",
+   "s": 30.77,
+   "e": 30.92
+  },
+  {
+   "chunk": 6,
+   "i": 2,
+   "text": "almost",
+   "n": "almost",
+   "s": 30.92,
+   "e": 31.21
+  },
+  {
+   "chunk": 6,
+   "i": 3,
+   "text": "all",
+   "n": "all",
+   "s": 31.21,
+   "e": 31.45
+  },
+  {
+   "chunk": 6,
+   "i": 4,
+   "text": "of",
+   "n": "of",
+   "s": 31.45,
+   "e": 31.52
+  },
+  {
+   "chunk": 6,
+   "i": 5,
+   "text": "it",
+   "n": "it",
+   "s": 31.52,
+   "e": 31.6
+  },
+  {
+   "chunk": 6,
+   "i": 6,
+   "text": "into",
+   "n": "into",
+   "s": 31.6,
+   "e": 31.76
+  },
+  {
+   "chunk": 6,
+   "i": 7,
+   "text": "colorless",
+   "n": "colorless",
+   "s": 31.76,
+   "e": 32.19
+  },
+  {
+   "chunk": 6,
+   "i": 8,
+   "text": "vitamin",
+   "n": "vitamin",
+   "s": 32.19,
+   "e": 32.48
+  },
+  {
+   "chunk": 6,
+   "i": 9,
+   "text": "A.",
+   "n": "a",
+   "s": 32.48,
+   "e": 32.74
+  },
+  {
+   "chunk": 6,
+   "i": 10,
+   "text": "So",
+   "n": "so",
+   "s": 32.96,
+   "e": 33.18
+  },
+  {
+   "chunk": 6,
+   "i": 11,
+   "text": "goat",
+   "n": "goat",
+   "s": 33.18,
+   "e": 33.39
+  },
+  {
+   "chunk": 6,
+   "i": 12,
+   "text": "butter",
+   "n": "butter",
+   "s": 33.39,
+   "e": 33.58
+  },
+  {
+   "chunk": 6,
+   "i": 13,
+   "text": "comes",
+   "n": "comes",
+   "s": 33.58,
+   "e": 33.83
+  },
+  {
+   "chunk": 6,
+   "i": 14,
+   "text": "out",
+   "n": "out",
+   "s": 33.83,
+   "e": 34.01
+  },
+  {
+   "chunk": 6,
+   "i": 15,
+   "text": "snow",
+   "n": "snow",
+   "s": 34.01,
+   "e": 34.41
+  },
+  {
+   "chunk": 6,
+   "i": 16,
+   "text": "white.",
+   "n": "white",
+   "s": 34.41,
+   "e": 34.79
+  },
+  {
+   "chunk": 7,
+   "i": 0,
+   "text": "Same",
+   "n": "same",
+   "s": 35.11,
+   "e": 35.33
+  },
+  {
+   "chunk": 7,
+   "i": 1,
+   "text": "grass.",
+   "n": "grass",
+   "s": 35.33,
+   "e": 35.85
+  },
+  {
+   "chunk": 7,
+   "i": 2,
+   "text": "Same",
+   "n": "same",
+   "s": 35.85,
+   "e": 36.24
+  },
+  {
+   "chunk": 7,
+   "i": 3,
+   "text": "field.",
+   "n": "field",
+   "s": 36.24,
+   "e": 36.7
+  },
+  {
+   "chunk": 7,
+   "i": 4,
+   "text": "Completely",
+   "n": "completely",
+   "s": 36.7,
+   "e": 37.31
+  },
+  {
+   "chunk": 7,
+   "i": 5,
+   "text": "different",
+   "n": "different",
+   "s": 37.31,
+   "e": 37.59
+  },
+  {
+   "chunk": 7,
+   "i": 6,
+   "text": "color.",
+   "n": "color",
+   "s": 37.59,
+   "e": 37.91
+  },
+  {
+   "chunk": 8,
+   "i": 0,
+   "text": "And",
+   "n": "and",
+   "s": 38.33,
+   "e": 38.58
+  },
+  {
+   "chunk": 8,
+   "i": 1,
+   "text": "it",
+   "n": "it",
+   "s": 38.58,
+   "e": 38.71
+  },
+  {
+   "chunk": 8,
+   "i": 2,
+   "text": "gets",
+   "n": "gets",
+   "s": 38.71,
+   "e": 38.9
+  },
+  {
+   "chunk": 8,
+   "i": 3,
+   "text": "worse.",
+   "n": "worse",
+   "s": 38.9,
+   "e": 39.31
+  },
+  {
+   "chunk": 8,
+   "i": 4,
+   "text": "Winter",
+   "n": "winter",
+   "s": 39.69,
+   "e": 39.94
+  },
+  {
+   "chunk": 8,
+   "i": 5,
+   "text": "cows",
+   "n": "cows",
+   "s": 39.94,
+   "e": 40.32
+  },
+  {
+   "chunk": 8,
+   "i": 6,
+   "text": "ate",
+   "n": "ate",
+   "s": 40.32,
+   "e": 40.5
+  },
+  {
+   "chunk": 8,
+   "i": 7,
+   "text": "hay,",
+   "n": "hay",
+   "s": 40.5,
+   "e": 40.95
+  },
+  {
+   "chunk": 8,
+   "i": 8,
+   "text": "so",
+   "n": "so",
+   "s": 40.95,
+   "e": 41.13
+  },
+  {
+   "chunk": 8,
+   "i": 9,
+   "text": "winter",
+   "n": "winter",
+   "s": 41.13,
+   "e": 41.38
+  },
+  {
+   "chunk": 8,
+   "i": 10,
+   "text": "butter",
+   "n": "butter",
+   "s": 41.38,
+   "e": 41.56
+  },
+  {
+   "chunk": 8,
+   "i": 11,
+   "text": "came",
+   "n": "came",
+   "s": 41.56,
+   "e": 41.77
+  },
+  {
+   "chunk": 8,
+   "i": 12,
+   "text": "out",
+   "n": "out",
+   "s": 41.77,
+   "e": 41.91
+  },
+  {
+   "chunk": 8,
+   "i": 13,
+   "text": "pale.",
+   "n": "pale",
+   "s": 41.91,
+   "e": 42.43
+  },
+  {
+   "chunk": 9,
+   "i": 0,
+   "text": "So",
+   "n": "so",
+   "s": 42.71,
+   "e": 42.89
+  },
+  {
+   "chunk": 9,
+   "i": 1,
+   "text": "butter",
+   "n": "butter",
+   "s": 42.89,
+   "e": 43.14
+  },
+  {
+   "chunk": 9,
+   "i": 2,
+   "text": "makers",
+   "n": "makers",
+   "s": 43.14,
+   "e": 43.49
+  },
+  {
+   "chunk": 9,
+   "i": 3,
+   "text": "dyed",
+   "n": "dyed",
+   "s": 43.49,
+   "e": 43.82
+  },
+  {
+   "chunk": 9,
+   "i": 4,
+   "text": "their",
+   "n": "their",
+   "s": 43.82,
+   "e": 43.99
+  },
+  {
+   "chunk": 9,
+   "i": 5,
+   "text": "own",
+   "n": "own",
+   "s": 43.99,
+   "e": 44.3
+  },
+  {
+   "chunk": 9,
+   "i": 6,
+   "text": "butter",
+   "n": "butter",
+   "s": 44.3,
+   "e": 44.53
+  },
+  {
+   "chunk": 9,
+   "i": 7,
+   "text": "yellow",
+   "n": "yellow",
+   "s": 44.53,
+   "e": 44.83
+  },
+  {
+   "chunk": 9,
+   "i": 8,
+   "text": "with",
+   "n": "with",
+   "s": 44.83,
+   "e": 45.07
+  },
+  {
+   "chunk": 9,
+   "i": 9,
+   "text": "annatto",
+   "n": "annatto",
+   "s": 45.07,
+   "e": 45.52
+  },
+  {
+   "chunk": 9,
+   "i": 10,
+   "text": "seeds,",
+   "n": "seeds",
+   "s": 45.52,
+   "e": 45.88
+  },
+  {
+   "chunk": 9,
+   "i": 11,
+   "text": "then",
+   "n": "then",
+   "s": 46.07,
+   "e": 46.25
+  },
+  {
+   "chunk": 9,
+   "i": 12,
+   "text": "cried",
+   "n": "cried",
+   "s": 46.25,
+   "e": 46.59
+  },
+  {
+   "chunk": 9,
+   "i": 13,
+   "text": "fraud",
+   "n": "fraud",
+   "s": 46.59,
+   "e": 47.07
+  },
+  {
+   "chunk": 9,
+   "i": 14,
+   "text": "when",
+   "n": "when",
+   "s": 47.07,
+   "e": 47.23
+  },
+  {
+   "chunk": 9,
+   "i": 15,
+   "text": "margarine",
+   "n": "margarine",
+   "s": 47.23,
+   "e": 47.69
+  },
+  {
+   "chunk": 9,
+   "i": 16,
+   "text": "did",
+   "n": "did",
+   "s": 47.69,
+   "e": 47.81
+  },
+  {
+   "chunk": 9,
+   "i": 17,
+   "text": "the",
+   "n": "the",
+   "s": 47.81,
+   "e": 47.88
+  },
+  {
+   "chunk": 9,
+   "i": 18,
+   "text": "same",
+   "n": "same",
+   "s": 47.88,
+   "e": 48.12
+  },
+  {
+   "chunk": 9,
+   "i": 19,
+   "text": "thing.",
+   "n": "thing",
+   "s": 48.12,
+   "e": 48.49
+  },
+  {
+   "chunk": 10,
+   "i": 0,
+   "text": "Fake",
+   "n": "fake",
+   "s": 48.86,
+   "e": 49.17
+  },
+  {
+   "chunk": 10,
+   "i": 1,
+   "text": "yellow,",
+   "n": "yellow",
+   "s": 49.17,
+   "e": 49.54
+  },
+  {
+   "chunk": 10,
+   "i": 2,
+   "text": "fighting",
+   "n": "fighting",
+   "s": 49.54,
+   "e": 50.04
+  },
+  {
+   "chunk": 10,
+   "i": 3,
+   "text": "fake",
+   "n": "fake",
+   "s": 50.04,
+   "e": 50.33
+  },
+  {
+   "chunk": 10,
+   "i": 4,
+   "text": "yellow.",
+   "n": "yellow",
+   "s": 50.33,
+   "e": 50.77
+  },
+  {
+   "chunk": 11,
+   "i": 0,
+   "text": "The",
+   "n": "the",
+   "s": 51.4,
+   "e": 51.49
+  },
+  {
+   "chunk": 11,
+   "i": 1,
+   "text": "Supreme",
+   "n": "supreme",
+   "s": 51.49,
+   "e": 51.76
+  },
+  {
+   "chunk": 11,
+   "i": 2,
+   "text": "Court",
+   "n": "court",
+   "s": 51.76,
+   "e": 52.0
+  },
+  {
+   "chunk": 11,
+   "i": 3,
+   "text": "struck",
+   "n": "struck",
+   "s": 52.0,
+   "e": 52.32
+  },
+  {
+   "chunk": 11,
+   "i": 4,
+   "text": "down",
+   "n": "down",
+   "s": 52.32,
+   "e": 52.6
+  },
+  {
+   "chunk": 11,
+   "i": 5,
+   "text": "pink",
+   "n": "pink",
+   "s": 52.6,
+   "e": 52.86
+  },
+  {
+   "chunk": 11,
+   "i": 6,
+   "text": "margarine",
+   "n": "margarine",
+   "s": 52.86,
+   "e": 53.24
+  },
+  {
+   "chunk": 11,
+   "i": 7,
+   "text": "in",
+   "n": "in",
+   "s": 53.24,
+   "e": 53.34
+  },
+  {
+   "chunk": 11,
+   "i": 8,
+   "text": "eighteen",
+   "n": "eighteen",
+   "s": 53.34,
+   "e": 53.69
+  },
+  {
+   "chunk": 11,
+   "i": 9,
+   "text": "ninety",
+   "n": "ninety",
+   "s": 53.69,
+   "e": 53.96
+  },
+  {
+   "chunk": 11,
+   "i": 10,
+   "text": "eight.",
+   "n": "eight",
+   "s": 53.96,
+   "e": 54.35
+  },
+  {
+   "chunk": 12,
+   "i": 0,
+   "text": "But",
+   "n": "but",
+   "s": 54.35,
+   "e": 54.62
+  },
+  {
+   "chunk": 12,
+   "i": 1,
+   "text": "yellow",
+   "n": "yellow",
+   "s": 54.62,
+   "e": 54.93
+  },
+  {
+   "chunk": 12,
+   "i": 2,
+   "text": "margarine",
+   "n": "margarine",
+   "s": 54.93,
+   "e": 55.34
+  },
+  {
+   "chunk": 12,
+   "i": 3,
+   "text": "stayed",
+   "n": "stayed",
+   "s": 55.34,
+   "e": 55.61
+  },
+  {
+   "chunk": 12,
+   "i": 4,
+   "text": "banned",
+   "n": "banned",
+   "s": 55.61,
+   "e": 55.91
+  },
+  {
+   "chunk": 12,
+   "i": 5,
+   "text": "for",
+   "n": "for",
+   "s": 55.91,
+   "e": 56.16
+  },
+  {
+   "chunk": 12,
+   "i": 6,
+   "text": "decades.",
+   "n": "decades",
+   "s": 56.16,
+   "e": 56.97
+  },
+  {
+   "chunk": 12,
+   "i": 7,
+   "text": "Wisconsin",
+   "n": "wisconsin",
+   "s": 57.17,
+   "e": 57.57
+  },
+  {
+   "chunk": 12,
+   "i": 8,
+   "text": "held",
+   "n": "held",
+   "s": 57.57,
+   "e": 57.74
+  },
+  {
+   "chunk": 12,
+   "i": 9,
+   "text": "out",
+   "n": "out",
+   "s": 57.74,
+   "e": 57.85
+  },
+  {
+   "chunk": 12,
+   "i": 10,
+   "text": "until",
+   "n": "until",
+   "s": 57.85,
+   "e": 58.08
+  },
+  {
+   "chunk": 12,
+   "i": 11,
+   "text": "nineteen",
+   "n": "nineteen",
+   "s": 58.08,
+   "e": 58.42
+  },
+  {
+   "chunk": 12,
+   "i": 12,
+   "text": "sixty",
+   "n": "sixty",
+   "s": 58.42,
+   "e": 58.73
+  },
+  {
+   "chunk": 12,
+   "i": 13,
+   "text": "seven,",
+   "n": "seven",
+   "s": 58.73,
+   "e": 59.13
+  },
+  {
+   "chunk": 12,
+   "i": 14,
+   "text": "so",
+   "n": "so",
+   "s": 59.34,
+   "e": 59.5
+  },
+  {
+   "chunk": 12,
+   "i": 15,
+   "text": "families",
+   "n": "families",
+   "s": 59.5,
+   "e": 59.93
+  },
+  {
+   "chunk": 12,
+   "i": 16,
+   "text": "squeezed",
+   "n": "squeezed",
+   "s": 59.93,
+   "e": 60.37
+  },
+  {
+   "chunk": 12,
+   "i": 17,
+   "text": "a",
+   "n": "a",
+   "s": 60.37,
+   "e": 60.44
+  },
+  {
+   "chunk": 12,
+   "i": 18,
+   "text": "dye",
+   "n": "dye",
+   "s": 60.44,
+   "e": 60.72
+  },
+  {
+   "chunk": 12,
+   "i": 19,
+   "text": "capsule",
+   "n": "capsule",
+   "s": 60.72,
+   "e": 61.13
+  },
+  {
+   "chunk": 12,
+   "i": 20,
+   "text": "into",
+   "n": "into",
+   "s": 61.13,
+   "e": 61.37
+  },
+  {
+   "chunk": 12,
+   "i": 21,
+   "text": "white",
+   "n": "white",
+   "s": 61.37,
+   "e": 61.7
+  },
+  {
+   "chunk": 12,
+   "i": 22,
+   "text": "margarine",
+   "n": "margarine",
+   "s": 61.7,
+   "e": 62.1
+  },
+  {
+   "chunk": 12,
+   "i": 23,
+   "text": "at",
+   "n": "at",
+   "s": 62.1,
+   "e": 62.27
+  },
+  {
+   "chunk": 12,
+   "i": 24,
+   "text": "home.",
+   "n": "home",
+   "s": 62.27,
+   "e": 62.59
+  },
+  {
+   "chunk": 13,
+   "i": 0,
+   "text": "So",
+   "n": "so",
+   "s": 63.28,
+   "e": 63.54
+  },
+  {
+   "chunk": 13,
+   "i": 1,
+   "text": "next",
+   "n": "next",
+   "s": 63.54,
+   "e": 63.76
+  },
+  {
+   "chunk": 13,
+   "i": 2,
+   "text": "time",
+   "n": "time",
+   "s": 63.76,
+   "e": 63.93
+  },
+  {
+   "chunk": 13,
+   "i": 3,
+   "text": "someone",
+   "n": "someone",
+   "s": 63.93,
+   "e": 64.18
+  },
+  {
+   "chunk": 13,
+   "i": 4,
+   "text": "says",
+   "n": "says",
+   "s": 64.18,
+   "e": 64.39
+  },
+  {
+   "chunk": 13,
+   "i": 5,
+   "text": "real",
+   "n": "real",
+   "s": 64.39,
+   "e": 64.73
+  },
+  {
+   "chunk": 13,
+   "i": 6,
+   "text": "butter",
+   "n": "butter",
+   "s": 64.73,
+   "e": 65.05
+  },
+  {
+   "chunk": 13,
+   "i": 7,
+   "text": "is",
+   "n": "is",
+   "s": 65.05,
+   "e": 65.24
+  },
+  {
+   "chunk": 13,
+   "i": 8,
+   "text": "naturally",
+   "n": "naturally",
+   "s": 65.24,
+   "e": 65.84
+  },
+  {
+   "chunk": 13,
+   "i": 9,
+   "text": "yellow,",
+   "n": "yellow",
+   "s": 65.84,
+   "e": 66.19
+  },
+  {
+   "chunk": 13,
+   "i": 10,
+   "text": "tell",
+   "n": "tell",
+   "s": 66.52,
+   "e": 66.72
+  },
+  {
+   "chunk": 13,
+   "i": 11,
+   "text": "them:",
+   "n": "them",
+   "s": 66.72,
+   "e": 66.96
+  },
+  {
+   "chunk": 14,
+   "i": 0,
+   "text": "Follow",
+   "n": "follow",
+   "s": 67.3,
+   "e": 67.6
+  },
+  {
+   "chunk": 14,
+   "i": 1,
+   "text": "for",
+   "n": "for",
+   "s": 67.6,
+   "e": 67.8
+  },
+  {
+   "chunk": 14,
+   "i": 2,
+   "text": "one",
+   "n": "one",
+   "s": 67.99,
+   "e": 68.26
+  },
+  {
+   "chunk": 14,
+   "i": 3,
+   "text": "unhinged",
+   "n": "unhinged",
+   "s": 68.26,
+   "e": 68.79
+  },
+  {
+   "chunk": 14,
+   "i": 4,
+   "text": "fact",
+   "n": "fact",
+   "s": 68.79,
+   "e": 69.2
+  },
+  {
+   "chunk": 14,
+   "i": 5,
+   "text": "every",
+   "n": "every",
+   "s": 69.2,
+   "e": 69.53
+  },
+  {
+   "chunk": 14,
+   "i": 6,
+   "text": "single",
+   "n": "single",
+   "s": 69.53,
+   "e": 69.75
+  },
+  {
+   "chunk": 14,
+   "i": 7,
+   "text": "day.",
+   "n": "day",
+   "s": 69.75,
+   "e": 69.94
+  }
+ ],
+ "lines": [
+  "America once forced margarine to be dyed pink.",
+  "Not a joke. In the late eighteen hundreds, New Hampshire, Vermont and South Dakota passed pink margarine laws.",
+  "Why? Because margarine is naturally white. It started as beef fat, invented to win a prize from Napoleon the Third.",
+  "And dairy farmers were terrified people would mistake it for butter.",
+  "But here's the insane part. Butter's yellow isn't really butter either.",
+  "It's beta carotene, the orange pigment in fresh grass. Cows store a lot of it in their fat, and it ends up in the cream.",
+  "Goats turn almost all of it into colorless vitamin A. So goat butter comes out snow white.",
+  "Same grass. Same field. Completely different color.",
+  "And it gets worse. Winter cows ate hay, so winter butter came out pale.",
+  "So butter makers dyed their own butter yellow with annatto seeds, then cried fraud when margarine did the same thing.",
+  "Fake yellow, fighting fake yellow.",
+  "The Supreme Court struck down pink margarine in eighteen ninety eight.",
+  "But yellow margarine stayed banned for decades. Wisconsin held out until nineteen sixty seven, so families squeezed a dye capsule into white margarine at home.",
+  "So next time someone says real butter is naturally yellow, tell them:",
+  "Follow for one unhinged fact every single day."
+ ]
+}
