@@ -1,0 +1,10 @@
+*.mp4
+*.mp3
+*.raw
+*.wav
+preview/
+q_*.png
+sheet*.png
+qa.png
+segs.txt
+__pycache__/
